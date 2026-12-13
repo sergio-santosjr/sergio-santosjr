@@ -16,7 +16,7 @@ Tenho me dedicado a construir uma base sólida em lógica de programação, orie
 ---
 
 ### 📂 Projetos em Destaque no Perfil
-* **[Projeto Clínica Vida](https://github.com/sergio-santosjr/Projeto_Clinica_Vida): ** Sistema de cadastro e gerenciamento de pacientes desenvolvido em Python, utilizando Programação Orientada a Objetos (POO), validação de dados e organização de registros.
+* **[Projeto Clínica Vida](https://github.com/sergio-santosjr/Projeto_Clinica_Vida):** Sistema de cadastro e gerenciamento de pacientes desenvolvido em Python, utilizando Programação Orientada a Objetos (POO), validação de dados e organização de registros.
 * **[Projeto SQL — Loja](https://github.com/sergio-santosjr/Projeto_SQL_Loja):** Modelagem relacional completa em SQL Server com criação de tabelas, chaves primárias/estrangeiras e consultas de relatórios.
 * **[Calculadora Java (POO e Interfaces)](https://github.com/sergio-santosjr/Calculadora_Java_POO_Interface):** Aplicação aplicando Programação Orientada a Objetos, polimorfismo, interfaces e tratamento de exceções.
 * **[Testes de Caixa Branca — Saque Bancário](https://github.com/sergio-santosjr/Teste_Caixa_Branca_Opera-o_Saque):** Mapeamento de Grafo de Fluxo de Controle (CFG) e testes estruturais de cobertura em Python.
